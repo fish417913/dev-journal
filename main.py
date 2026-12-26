@@ -44,3 +44,6 @@ def add_entry(title: str, content: str, tags: list[str], db_path: Path) -> None:
     entry = JournalEntry(title=title, content=content, tags=tags)
     entries.append(entry)
     save_entries(entries, db_path)
+
+
+# Adding a comment for a test
